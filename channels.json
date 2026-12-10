@@ -1,1 +1,21 @@
+{
+  "razgon": [
+    {
+      "name": "Razgon Signal #1",
+      "market": "XAUUSD / Sintetika",
+      "risk": "Yuqori risk",
+      "desc": "Yuqori volatillik va tezkor harakatlar uchun qisqa muddatli signallar.",
+      "url": "https://t.me/your_razgon_channel_1"
+    }
+  ],
+  "stabil": [
+    {
+      "name": "Stabil Daromad #1",
+      "market": "Forex / Oltin",
+      "risk": "Past / O'rtacha risk",
+      "desc": "Risk-menejment asosida, shoshilmasdan barqaror o'sish uchun signallar.",
+      "url": "https://t.me/your_stabil_channel_1"
+    }
+  ]
+}
 
